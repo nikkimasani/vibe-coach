@@ -6,3 +6,6 @@ Everything runs in the browser. Progress is saved in localStorage. No API keys o
 
 ## Deploy
 Vercel: import the repo, no build settings.
+
+## Progress sync
+Progress syncs through the API in the Cloudflare copy of this app (`vibe-coach-cloudflare` repo, `worker.js`). Nothing extra to set up on Vercel.
